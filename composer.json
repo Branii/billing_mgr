@@ -1,0 +1,17 @@
+{
+    "name": "enzerhub/billing_mgr",
+    "description": "Billing system",
+    "version":"1.0",
+    "autoload": {
+        "classmap": [
+            "app/"
+        ]
+    },
+    "authors": [
+        {
+            "name": "branii",
+            "email": "braniiblack@email.com"
+        }
+    ],
+    "require": {}
+}
